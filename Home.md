@@ -1,0 +1,1 @@
+Welcome to the official documentation for the Sara AI Platform, a full-stack AI system featuring a modular Python backend, React/Vite frontend, local LLM inference, hybrid cloud-local utilities, and a long-term roadmap for advanced AI features.
